@@ -1,0 +1,363 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* HEADER */
+header{
+    height: 100px;
+    background-color:#4d4d5c;
+    padding:0 50px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+}
+
+.logo{
+    text-transform: uppercase;
+    color: #6cc091;
+    font-weight: 200px;
+}
+
+
+.menu a{
+    color: #fff;
+    text-transform: uppercase;
+    text-decoration:none;
+    padding: 0 0px;
+    
+        /*PARA REESTABLECER*/
+        /* padding: 0 10px;      */
+    /*transition: 0.4s;*/
+}
+
+.menu3 {
+
+    display: flex;
+    align-items: center;
+    list-style: none;
+
+  }
+  
+
+  .menu3 li {
+
+    height: 100%;
+    margin-right: 30px;
+    font-size: 20px;
+    position: relative;
+    color: #fff;
+    padding: 0px 0px;
+    text-transform: uppercase;
+    text-shadow: 0 0 15px #8e54e9;
+ 
+  }
+  
+.mostrar_menu, .esconder_menu{
+    font-size: 30px;
+    cursor: pointer;
+   display: none;
+}
+
+.mostrar_menu{
+    order:1;
+}
+
+
+.mostrar_menu:hover,
+.esconder_menu:hover{
+    color:#6cc091;
+}
+
+/* .menu a:after {
+    content: "";
+    width: 0%;
+    height: 1px;
+ display: block;
+    transition: all 0.3s;
+    bottom: 25%;
+  }
+  .menu a:hover::after {
+    width: 100%;
+    height: 1px;
+    background-color: #fff;
+  } */
+
+/*PARA BORRAR*/
+  .menu a::after{
+    content: '';
+    position: absolute;
+    bottom: 0%;
+    height: 3px;
+    width: 0%;
+    /*PARA BORRAR*/
+    display: block;
+    /* background: #34efdf; */
+    border-radius: 12px;
+    transition: all 0.4s ease;
+  }
+  /* .menu a:hover:after{
+    width: 100%;
+  } */
+  
+  .menu a:hover::after{
+    width: 100%;
+    height: 1px;
+    background-color: #6cc091;;
+  }
+
+#check{
+    display: none;
+}
+
+/*SECTION*/
+#banner{
+    padding: 0 50px;
+    background-image: url(./imagenes/imagen.jpg);
+    height: 45vh;
+    background-size: cover;
+    background-position: center;
+}
+#banner::before{
+    content: '';
+    background-color: rgba(77, 77,92, 0.6);
+    position: absolute;
+    width:100%;
+    height: 45vh;
+    left: 0;
+}
+
+.contenido-banner{
+    position: relative;
+    color: #fff;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.contenido-banner h3{
+    font-size: 30px;
+    font-weight: 400;
+    padding: 10px 0px;
+}
+
+.contenido-banner h3 span{
+    font-weight: 600;
+}
+
+.boton-empezar{
+    text-decoration: none;
+    color:#fff;
+    border: 1px solid #6cc091;
+    padding: 20px 40px;
+    align-self: baseline;
+    transition: all 0.4s;
+}
+.boton-empezar:hover{
+    background: #6cc09070;
+}
+/*PERSONAS*/
+#personas{
+    padding: 30px 30px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+#personas img{
+    border-radius: 100%;
+    width: 100px;
+    height: 100px;
+}
+#personas div {
+    padding: 10px 10px;
+}
+#personas div h4 {
+    color:#4D4D5C ;
+    font-size: 20px;
+    margin: 15px 0px;
+}
+#personas div p {
+    color: #4D4D5C87;
+    font-size: 18px;
+}
+.boton-saber-mas{
+    display: inline-block;
+    text-decoration: none;
+    color: #6CC091;
+    padding: 10px 30px;
+    border: 3px solid #6CC091;
+    border-radius: 30px;
+    margin-top: 15px;
+    transition: all 0.4s;
+}
+.boton-saber-mas:hover{
+    background: #6cc091;
+    color: #fff;
+}
+
+#iconos{
+    padding: 0px 50px;
+    background: rgba(77, 77,92, 0.6);
+}
+.contenido-iconos{
+    padding: 50px 50px 0px 50px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.contenido-iconos div{
+    flex: 1;
+    margin: 20px 20px;
+    border-right: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+#icono-mobible{
+    border: none;
+}
+svg {
+    fill: #6cc091;
+    width:60px; 
+    height:60px;
+}
+.contenido-iconos div h6 {
+    color: #fff;
+    font-size: 20px ;
+    font-weight:100 ;
+    margin: 10px 0px;
+}
+.contenido-iconos div p {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 15px;
+}
+.boton-iconos{
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+/*CONTACTO*/
+#contacto{
+    background:#6cc091;
+    color: #fff;
+    padding: 50px 50px;
+}
+#contacto h4 {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+#contacto form{
+    max-width: 80%;
+    margin: 0 auto;
+}
+.datos-form{
+    display: flex;
+}
+.datos-form div{
+    padding: 10px;
+    flex: 1;
+}
+form label {
+    display: block;
+    margin-bottom: 10px;
+}
+form input, form textarea{
+    background: #6CC091;
+    border-radius: 10px;
+    border: 2px solid #8dcca9;
+    padding: 10px 5px;
+    outline: 0;
+    color: #fff;
+    width: 100%;
+}
+form input:focus, form textarea:focus{
+    border-color: #4bae77;
+    box-shadow: 0 0 0 1px #4bae77;
+}
+form input::placeholder, form textarea::placeholder{
+    color: #fff;
+}
+.mensaje{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+ .boton-formulario  boton-saber-mas{
+    display: block;
+    border: 1px solid #fff;
+    color: #fff;
+    text-align: center;
+    transition: 0.4s;
+}
+.boton-formulario .boton-saber-mas:hover{
+    background: #4fa776ad;
+}
+footer{
+    background: #4D4D5C;
+    color:#cccccc4a;  
+    padding: 10px 0px;
+    text-align: center;
+}
+
+/*RESPONSIVE*/
+@media(max-width:768px) {
+    /*HEADER*/
+    .mostrar_menu,
+    .esconder_menu{
+        display: block;
+    }
+    
+    .menu{
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        background:#4D4D5C;
+        right: -100%;
+        top: 0px;
+        text-align: center; 
+        padding: 100px 0px;
+        z-index: 100;
+        transition: 0.8s;
+    }
+
+    .menu3 {
+        display: block;
+        padding: 0px;
+    } 
+
+    /* .menu3 a {
+        width: fit-content;
+    } */
+
+     .menu3 a::after{
+        content: none;
+    } 
+    .esconder_menu{
+        position:absolute;
+        top: 40px;
+        right: 40px;
+    }
+    #check:checked ~ .menu{
+        right: 0;
+
+    }
+    /*PERSONAS*/
+    #personas{
+        flex-direction: column;
+
+    }
+    /*ICONOS*/
+    .contenido-iconos{
+        flex-direction: column;
+    }
+    .contenido-iconos div {
+    border: none;    
+    }
+    /*FORMULARIO*/
+    .datos-form{
+        flex-direction: column;
+    }
+}
